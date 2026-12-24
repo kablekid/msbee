@@ -36,8 +36,8 @@ export default function AboutPage() {
         </AnimatedSection>
         <AnimatedSection direction="right" className="relative mx-auto w-full max-w-xs">
           <div className="absolute -inset-4 -z-10 rotate-3 rounded-[2.5rem] bg-honey-300" />
-          <div className="relative aspect-[674/1200] overflow-hidden rounded-[2rem] shadow-2xl">
-            <Image src={centerPhotos.classroom.src} alt={centerPhotos.classroom.alt} fill sizes="320px" className="object-cover" />
+          <div className="relative aspect-[2/3] overflow-hidden rounded-[2rem] shadow-2xl">
+            <Image src={centerPhotos.reception.src} alt={centerPhotos.reception.alt} fill sizes="320px" className="object-cover" />
           </div>
           <Image
             src="/logo.png"
@@ -112,7 +112,7 @@ export default function AboutPage() {
           photos={[
             { ...centerPhotos.scienceFair, caption: "Ms Bee Science Fair" },
             { ...centerPhotos.experiment, caption: "Hands-on experiments" },
-            { ...centerPhotos.circleTime, caption: "Circle time" },
+            { ...centerPhotos.teacherCircle, caption: "Circle time" },
           ]}
         />
       </section>

@@ -6,7 +6,7 @@ import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import { gallery, type GalleryCategory } from "@/lib/data";
 
-const filters: ("All" | GalleryCategory)[] = ["All", "Tutoring", "STEM & Science", "Early Years", "Summer Camp"];
+const filters: ("All" | GalleryCategory)[] = ["All", "Our Center", "Early Years", "Tutoring", "STEM & Science"];
 
 // Tall photos span two rows, wide photos span two columns.
 const tileSpan = (w?: number, h?: number) => (!w || !h ? "" : h / w > 1.3 ? "row-span-2" : w / h > 1.2 ? "col-span-2" : "");

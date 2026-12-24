@@ -368,9 +368,9 @@ export const faqs: { q: string; a: string; program?: ProgramKey }[] = [
   },
 ];
 
-export type GalleryCategory = "Tutoring" | "STEM & Science" | "Early Years" | "Summer Camp";
+export type GalleryCategory = "Our Center" | "Early Years" | "Tutoring" | "STEM & Science";
 
-// Real photos (with `photo`) show first; emoji tiles are placeholders until more photos arrive.
+// Real photos from the center. The first few show on the home page.
 export const gallery: {
   id: number;
   title: string;
@@ -381,25 +381,23 @@ export const gallery: {
   w?: number;
   h?: number;
 }[] = [
+  { id: 115, title: "Circle time with our teacher", category: "Early Years", emoji: "🐝", gradient: "from-honey-200 to-honey-300", photo: "/photos/teacher-circle-time.jpg", w: 1600, h: 1066 },
   { id: 103, title: "Coding with lights and circuits", category: "STEM & Science", emoji: "💡", gradient: "from-sky-200 to-blue-300", photo: "/photos/electronics-coding.jpg", w: 2000, h: 1502 },
-  { id: 101, title: "Circle time", category: "Early Years", emoji: "🐝", gradient: "from-honey-200 to-honey-300", photo: "/photos/circle-time.webp", w: 674, h: 1200 },
+  { id: 108, title: "Our reception", category: "Our Center", emoji: "🐝", gradient: "from-honey-200 to-honey-300", photo: "/photos/reception-desk.jpg", w: 1066, h: 1600 },
+  { id: 114, title: "Singing together", category: "Early Years", emoji: "🎵", gradient: "from-cyan-200 to-sky-300", photo: "/photos/singing-together.jpg", w: 1600, h: 1066 },
   { id: 104, title: "Tutoring session", category: "Tutoring", emoji: "📚", gradient: "from-sky-200 to-blue-300", photo: "/photos/tutoring-session.jpg", w: 961, h: 1280 },
+  { id: 113, title: "Our early-years room", category: "Our Center", emoji: "🧸", gradient: "from-amber-200 to-orange-300", photo: "/photos/early-years-room.jpg", w: 1600, h: 1066 },
   { id: 105, title: "Building a robot together", category: "STEM & Science", emoji: "🤖", gradient: "from-indigo-200 to-violet-300", photo: "/photos/robotics-group.jpg", w: 1080, h: 1129 },
+  { id: 116, title: "Music and movement", category: "Early Years", emoji: "🎶", gradient: "from-cyan-200 to-sky-300", photo: "/photos/movement-time.jpg", w: 1600, h: 1066 },
+  { id: 110, title: "Fun in the hallway", category: "Our Center", emoji: "🌸", gradient: "from-pink-200 to-fuchsia-300", photo: "/photos/hallway-play.jpg", w: 1600, h: 1066 },
   { id: 106, title: "Ms Bee Science Fair", category: "STEM & Science", emoji: "🔬", gradient: "from-emerald-200 to-teal-300", photo: "/photos/science-fair.png", w: 576, h: 1024 },
-  { id: 102, title: "Our Learn • Grow • Succeed classroom", category: "Early Years", emoji: "🔤", gradient: "from-sky-200 to-blue-300", photo: "/photos/classroom-alphabet-wall.webp", w: 674, h: 1200 },
+  { id: 111, title: "Our tutoring room", category: "Tutoring", emoji: "📝", gradient: "from-sky-200 to-blue-300", photo: "/photos/tutoring-room.jpg", w: 1600, h: 1066 },
+  { id: 101, title: "Circle time", category: "Early Years", emoji: "🐝", gradient: "from-honey-200 to-honey-300", photo: "/photos/circle-time.webp", w: 674, h: 1200 },
+  { id: 112, title: "A cubby for every backpack", category: "Our Center", emoji: "🎒", gradient: "from-rose-200 to-red-300", photo: "/photos/cubbies.jpg", w: 1600, h: 1066 },
   { id: 107, title: "Candle and jar experiment", category: "STEM & Science", emoji: "🕯️", gradient: "from-orange-200 to-red-300", photo: "/photos/science-experiment.webp", w: 576, h: 1024 },
-  { id: 1, title: "Reading circle", category: "Tutoring", emoji: "📚", gradient: "from-sky-200 to-blue-300" },
-  { id: 2, title: "Art & craft day", category: "Summer Camp", emoji: "🎨", gradient: "from-orange-200 to-red-300" },
-  { id: 3, title: "Jolly Phonics", category: "Early Years", emoji: "🔤", gradient: "from-pink-200 to-fuchsia-300" },
-  { id: 4, title: "Maths practice", category: "Tutoring", emoji: "🧮", gradient: "from-indigo-200 to-violet-300" },
-  { id: 5, title: "Music & movement", category: "Summer Camp", emoji: "🎵", gradient: "from-cyan-200 to-sky-300" },
-  { id: 6, title: "Play-based learning", category: "Early Years", emoji: "🧸", gradient: "from-amber-200 to-orange-300" },
-  { id: 7, title: "Exam preparation", category: "Tutoring", emoji: "📝", gradient: "from-emerald-200 to-teal-300" },
-  { id: 8, title: "Storytelling", category: "Summer Camp", emoji: "📖", gradient: "from-lime-200 to-green-300" },
-  { id: 9, title: "Building blocks", category: "Early Years", emoji: "🧱", gradient: "from-rose-200 to-red-300" },
-  { id: 10, title: "Public speaking", category: "Summer Camp", emoji: "🎤", gradient: "from-violet-200 to-purple-300" },
-  { id: 11, title: "Story time", category: "Early Years", emoji: "🐝", gradient: "from-yellow-200 to-honey-300" },
-  { id: 12, title: "Online class", category: "Tutoring", emoji: "💻", gradient: "from-slate-200 to-gray-300" },
+  { id: 109, title: "Our quiet nap room", category: "Our Center", emoji: "😴", gradient: "from-violet-200 to-purple-300", photo: "/photos/nap-room.jpg", w: 1066, h: 1600 },
+  { id: 102, title: "Our Learn • Grow • Succeed classroom", category: "Early Years", emoji: "🔤", gradient: "from-sky-200 to-blue-300", photo: "/photos/classroom-alphabet-wall.webp", w: 674, h: 1200 },
+  { id: 117, title: "Our office", category: "Our Center", emoji: "🐝", gradient: "from-honey-200 to-honey-300", photo: "/photos/reception-office.jpg", w: 1600, h: 1066 },
 ];
 
 export type BookSubject = "Early Learning" | "Math" | "Phonics & Reading" | "Writing" | "Science" | "Art";
@@ -544,4 +542,8 @@ export const centerPhotos = {
   electronics: { src: "/photos/electronics-coding.jpg", alt: "Two children watching LEDs light up on a breadboard circuit connected to a laptop" },
   scienceFair: { src: "/photos/science-fair.png", alt: "Students presenting their projects at the Ms Bee Science Fair" },
   experiment: { src: "/photos/science-experiment.webp", alt: "Children watching a candle-and-jar science experiment" },
+  teacherCircle: { src: "/photos/teacher-circle-time.jpg", alt: "A Ms Bee teacher leading young children in an activity on colourful foam mats" },
+  movement: { src: "/photos/movement-time.jpg", alt: "Children stretching their arms out during a music and movement activity" },
+  earlyYearsRoom: { src: "/photos/early-years-room.jpg", alt: "The bright early-years room with polka-dot walls, small colourful tables, and play mats" },
+  reception: { src: "/photos/reception-desk.jpg", alt: "The Ms Bee reception desk with the lit-up Ms Bee Early Education & Tutorial Center sign" },
 };
