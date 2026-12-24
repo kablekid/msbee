@@ -7,9 +7,9 @@ import Flower from "./Flower";
 import MsBeeMascot from "./MsBeeMascot";
 
 const bubbles = [
-  { label: "Tutoring", emoji: "📚", className: "top-6 left-0 bg-sky-100", delay: 0.6 },
-  { label: "Summer Camp", emoji: "☀️", className: "top-1/2 -right-2 bg-honey-100", delay: 0.8 },
-  { label: "Early Years", emoji: "🧸", className: "bottom-4 left-6 bg-emerald-100", delay: 1 },
+  { label: "Tutoring", className: "top-6 left-0 bg-sky-100", delay: 0.6 },
+  { label: "Summer Camp", className: "top-1/2 -right-2 bg-honey-100", delay: 0.8 },
+  { label: "Early Years", className: "bottom-4 left-6 bg-emerald-100", delay: 1 },
 ];
 
 export default function Hero() {
@@ -138,7 +138,6 @@ export default function Hero() {
               transition={{ opacity: { delay: b.delay }, scale: { delay: b.delay, type: "spring" }, y: { delay: b.delay, duration: 4, repeat: Infinity, ease: "easeInOut" } }}
               className={`absolute flex items-center gap-1.5 rounded-2xl px-2.5 py-1.5 text-xs font-bold text-hive-900 shadow-lg sm:gap-2 sm:px-4 sm:py-3 sm:text-base ${b.className}`}
             >
-              <span className="text-base sm:text-2xl">{b.emoji}</span>
               {b.label}
             </motion.div>
           ))}
